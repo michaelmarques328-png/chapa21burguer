@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapa 21 Burger | Smash na chapa, pedido pelo WhatsApp</title>
+<meta name="description" content="Projeto fictício de portfólio: site de hamburgueria com cardápio, carrinho e pedido pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-burger" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 6 0 0116 0z"/><path d="M3 13.5h18M4 16.5h16"/><path d="M5 19.5h14"/></g></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 8h12l1 12H5z"/><path d="M9 8a3 3 0 016 0"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r="0.6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-6-5.5-6-11a6 6 0 0112 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#inicio"><span class="sq">C21</span><span><strong>CHAPA 21</strong><small>BURGER · CIDADE MODELO</small></span></a>
+  <div class="topbtns">
+    <button class="redondo" data-carrinho aria-label="Abrir carrinho"><svg class="ico"><use href="#i-bag"/></svg><b class="badge" id="badge">0</b></button>
+    <button class="redondo" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">☰</button>
+  </div>
+  <nav id="menu" aria-label="Principal">
+    <a href="#destaques">Destaques</a><a href="#cardapio">Cardápio</a><a href="#como">Como pedir</a><a href="#avaliacoes">Avaliações</a><a href="#local">Onde estamos</a><a href="#duvidas">Dúvidas</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="vitrine" aria-hidden="true">
+      <div class="brilho"></div>
+      <div class="burger">
+        <i class="l pao-c"></i><i class="l alface"></i><i class="l queijo"></i><i class="l carne"></i><i class="l queijo"></i><i class="l carne"></i><i class="l queijo"></i><i class="l carne"></i><i class="l pao-b"></i>
+      </div>
+      <div class="etiqueta"><strong>TRIPLO SMASH</strong><small>3 x 90g de carne · R$ 34,90</small></div>
+    </div>
+    <div class="ent">
+      <div class="linha">
+        <span class="status" id="status"><i></i><span>Verificando horário</span></span>
+        <span class="cidade">CIDADE MODELO · MG</span>
+      </div>
+      <h1>Chapa quente.<br><em>Burger de respeito.</em></h1>
+      <p class="lead">Carne prensada na chapa, queijo derretendo e o molho da casa. Feito na hora, do jeito que você pedir.</p>
+      <a class="btn" href="#cardapio">Fazer meu pedido →</a>
+      <a class="btn vazado" href="#destaques">Ver destaques</a>
+      <ul class="infos">
+        <li><svg class="ico"><use href="#i-flame"/></svg>Feito na hora</li>
+        <li><svg class="ico"><use href="#i-pin"/></svg>Entrega e retirada</li>
+        <li><svg class="ico"><use href="#i-clock"/></svg>A partir das 18h</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="trilho"><span>SMASH ARTESANAL</span><span>FEITO NA HORA</span><span>ENTREGA E RETIRADA</span><span>PEDIDO PELO WHATSAPP</span><span>SMASH ARTESANAL</span><span>FEITO NA HORA</span><span>ENTREGA E RETIRADA</span><span>PEDIDO PELO WHATSAPP</span></div></div>
+
+  <section class="s">
+    <ul class="dif">
+      <li><svg class="ico"><use href="#i-burger"/></svg><div><h3>Carne de verdade</h3><p>Smash de 90g prensado na chapa, sem enchimento.</p></div></li>
+      <li><svg class="ico"><use href="#i-flame"/></svg><div><h3>Feito na hora</h3><p>Crosta dourada, queijo quente e montagem fresca.</p></div></li>
+      <li><svg class="ico"><use href="#i-clock"/></svg><div><h3>Chapa rápida</h3><p>Entrega e retirada sem enrolação.</p></div></li>
+      <li><svg class="ico"><use href="#i-wa"/></svg><div><h3>Pedido fácil</h3><p>Monte o carrinho e envie pelo WhatsApp.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="s" id="destaques">
+    <p class="ey">Destaques da casa</p>
+    <h2>Os mais pedidos</h2>
+    <p class="sub">Receitas intensas, ingredientes generosos e o ponto certo da chapa.</p>
+    <div class="carrossel" id="topo"></div>
+  </section>
+
+  <section class="s" id="cardapio">
+    <p class="ey">Cardápio</p>
+    <h2>Escolha o seu</h2>
+    <div class="cats" id="cats" role="group" aria-label="Categorias"></div>
+    <div class="grade" id="grade"></div>
+  </section>
+
+  <section class="s" id="como">
+    <p class="ey">Pedido sem complicação</p>
+    <h2>Da chapa ao seu WhatsApp</h2>
+    <p class="sub">Você monta tudo aqui, a gente organiza o pedido e você só confirma.</p>
+    <ol class="passos">
+      <li data-n="01"><h3>Escolha</h3><p>Navegue pelo cardápio e adicione o que der vontade.</p></li>
+      <li data-n="02"><h3>Personalize</h3><p>Ajuste as quantidades e deixe observações no pedido.</p></li>
+      <li data-n="03"><h3>Calcule</h3><p>Veja o total com a taxa de entrega na hora.</p></li>
+      <li data-n="04"><h3>Confirme</h3><p>Envie o resumo pelo WhatsApp e aguarde a confirmação.</p></li>
+    </ol>
+  </section>
+
+  <section class="s" id="avaliacoes">
+    <p class="ey">Avaliações</p>
+    <h2>Quem provou, conta</h2>
+    <div class="aval">
+      <blockquote><span class="est">★★★★★</span>Carne suculenta e a batata chega crocante. Já virou o pedido da sexta.<cite>Rafaela P.</cite></blockquote>
+      <blockquote><span class="est">★★★★★</span>O Duplo Bacon é covardia. Pedi pelo site e chegou rápido.<cite>Diego M.</cite></blockquote>
+      <blockquote><span class="est">★★★★★</span>Fácil de pedir, tudo certinho. O molho da casa é viciante.<cite>Camila T.</cite></blockquote>
+    </div>
+    <div class="historia">
+      <h3>Sabor grande. Sem atalhos.</h3>
+      <p>A Chapa 21 nasceu do gosto por chapa quente e hambúrguer bem feito. Cada lanche é montado na hora, do jeito que você pedir.</p>
+    </div>
+  </section>
+
+  <section class="insta">
+    <svg class="ico grande"><use href="#i-ig"/></svg>
+    <h2>Siga a gente no Instagram</h2>
+    <p>Novidades, lançamentos e bastidores da chapa saem primeiro por lá: @chapa21.burger</p>
+    <a class="btn-insta" href="#">Seguir no Instagram →</a>
+  </section>
+
+  <section class="s" id="local">
+    <p class="ey">Onde nos encontrar</p>
+    <h2>Endereço e horários</h2>
+    <p class="sub">Retirada no balcão ou entrega na sua casa. Confira os horários antes de pedir.</p>
+    <div class="caixa">
+      <h3><svg class="ico"><use href="#i-pin"/></svg>Endereço</h3>
+      <p>Rua Exemplo, 123, Centro<br>Cidade Modelo, MG</p>
+      <h3><svg class="ico"><use href="#i-clock"/></svg>Horários</h3>
+      <ul class="horas" id="horas"></ul>
+      <a class="btn" data-wa href="#">Pedir pelo WhatsApp</a>
+      <a class="btn vazado" href="https://www.google.com/maps" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+    <a class="mapa" href="https://www.google.com/maps" target="_blank" rel="noopener"><span><svg class="ico grande"><use href="#i-pin"/></svg><br>Rua Exemplo, 123<br><small>Clique para abrir o mapa</small></span></a>
+  </section>
+
+  <section class="s" id="duvidas">
+    <p class="ey">Dúvidas frequentes</p>
+    <h2>Antes de pedir</h2>
+    <details><summary>Como faço meu pedido?</summary><p>Adicione os itens ao carrinho, informe seus dados e envie o resumo pelo WhatsApp. A loja confirma por lá.</p></details>
+    <details><summary>Vocês entregam ou só retirada?</summary><p>Os dois. Na entrega cobramos uma taxa fixa de R$ 6,00. Na retirada não há taxa.</p></details>
+    <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de débito, crédito e dinheiro, na entrega ou na retirada.</p></details>
+    <details><summary>Quais os horários de atendimento?</summary><p>De terça a domingo, das 18h às 23h30. Às segundas estamos fechados.</p></details>
+    <details><summary>Posso personalizar o hambúrguer?</summary><p>Pode. Use o campo de observações no carrinho para tirar ou pedir algo.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="rodape">
+    <div><h3>Chapa 21 Burger</h3><p>Smash burgers, hambúrgueres especiais e acompanhamentos feitos na chapa.</p></div>
+    <div><h3>Navegue</h3><p><a href="#inicio">Início</a><br><a href="#cardapio">Cardápio</a><br><a href="#como">Como pedir</a><br><a href="#local">Localização</a></p></div>
+    <div><h3>Atendimento</h3><p>Terça a domingo, 18h às 23h30<br>Entrega e retirada<br>(00) 90000-0000</p></div>
+  </div>
+  <p class="fim">Projeto fictício criado para portfólio.</p>
+</footer>
+
+<div class="barra">
+  <button class="b-carrinho" data-carrinho><svg class="ico"><use href="#i-bag"/></svg><span id="resumoBarra">Carrinho</span></button>
+  <button class="b-pedir" id="pedir">Fazer pedido</button>
+</div>
+
+<div class="veu" id="veu" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitulo" hidden>
+  <div class="sheet-topo"><h2 id="sheetTitulo">Seu pedido</h2><button class="redondo" id="fechar" aria-label="Fechar">✕</button></div>
+  <div id="linhas"></div>
+  <p class="vazio" id="vazio">Seu carrinho está vazio. Escolha algo no cardápio.</p>
+  <div id="fechamento" hidden>
+    <div class="chips" id="modo" role="group" aria-label="Como receber">
+      <button type="button" class="chip" data-modo="entrega" aria-pressed="true">Entrega</button>
+      <button type="button" class="chip" data-modo="retirada" aria-pressed="false">Retirada</button>
+    </div>
+    <label for="nome">Nome</label>
+    <input id="nome" autocomplete="name" placeholder="Seu nome">
+    <div id="campoEnd"><label for="end">Endereço de entrega</label>
+    <input id="end" autocomplete="street-address" placeholder="Rua, número e bairro"></div>
+    <label for="obs">Observações</label>
+    <input id="obs" placeholder="Ex.: sem cebola">
+    <dl class="tot"><div><dt>Subtotal</dt><dd id="sub">R$ 0,00</dd></div><div id="linhaTaxa"><dt>Taxa de entrega</dt><dd id="taxa">R$ 6,00</dd></div><div class="grande"><dt>Total</dt><dd id="total">R$ 0,00</dd></div></dl>
+    <p class="erro" id="erro" role="alert"></p>
+    <button class="btn cheio" id="enviar">Enviar pedido pelo WhatsApp</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
