@@ -65,9 +65,26 @@ function montarStatus() {
 }
 
 /* ---------- Cardápio ---------- */
+// Fotos reais (Unsplash, gratuitas) por item. Se uma foto falhar, o ícone volta.
+const FOTOS = {
+  classico: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+  cheddar: "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=800&q=80",
+  bacon: "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=80",
+  duplo: "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+  triplo: "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80",
+  salada: "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80",
+  combo1: "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80",
+  combo2: "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+  batata: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+  onion: "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=800&q=80",
+  refri: "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80",
+  shake: "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80"
+};
+
 function cartao(i) {
+  const foto = FOTOS[i.id];
   return `<article class="item">
-    <div class="foto"><svg class="ico"><use href="#i-burger"/></svg></div>
+    <div class="foto">${foto ? `<img src="${foto}" alt="${i.nome}" loading="lazy" onerror="this.remove()">` : ""}<svg class="ico"><use href="#i-burger"/></svg></div>
     <h3>${i.nome}</h3><p>${i.desc}</p>
     <div class="rod"><span class="preco">${brl(i.preco)}</span><div class="ctl" data-id="${i.id}"></div></div>
   </article>`;
